@@ -65,7 +65,7 @@ const EducationSection = () => {
               </div>
               <div>
                 <p className="text-sm font-medium text-foreground">AI SEO Certification — Zammy Zaif</p>
-                <p className="text-muted-foreground text-xs">February 2022 · ID: ZZ/MSEO/NOV 2021/0050M</p>
+                <p className="text-muted-foreground text-xs">February 2022 · ID: ZZ/MSEO/NOV-2021/0050M</p>
                 <a
                   href="https://it2.tv/seo-update/gseo-certificate-verification/"
                   target="_blank"
