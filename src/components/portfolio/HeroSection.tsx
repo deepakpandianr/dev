@@ -27,7 +27,7 @@ const HeroSection = () => {
             <span className="text-gradient">Pandian R</span>
           </h1>
           <p className="text-muted-foreground text-lg md:text-xl max-w-2xl mb-10 leading-relaxed">
-            Dynamic Web Developer with 4+ years of experience crafting responsive websites,
+            Dynamic Web Developer with 5+ years of experience crafting responsive websites,
             implementing SEO strategies, and delivering high-quality user experiences.
           </p>
 
