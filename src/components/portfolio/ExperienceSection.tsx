@@ -3,16 +3,32 @@ import { Briefcase } from "lucide-react";
 
 const experiences = [
   {
+    title: "Fullstack Web Developer",
+    company: "Acrossys Digital",
+    location: "Coimbatore",
+    period: "Dec 2025 — Current",
+    highlights: [
+      "Developed Figma designs into fully functional, custom WordPress websites with responsive and user-centric layouts.",
+      "Built and deployed custom WordPress plugins based on client requirements, leveraging AI tools like ChatGPT and Gemini to enhance development efficiency.",
+      "Designed and developed responsive websites using HTML, CSS, JavaScript, and WordPress, ensuring cross-platform compatibility and seamless user experiences.",
+      "Implemented effective SEO strategies using Google Analytics (GA4), Google Search Console (GSC), Google Tag Manager (GTM), and structured data to improve search visibility and increase organic traffic.",
+      "Optimized front-end performance and reduced server response time through efficient coding practices, caching techniques, and backend/database enhancements.",
+      "Strengthened website security by identifying vulnerabilities, applying timely patches, and maintaining updated software and plugins.",
+      "Converted HTML designs into custom WordPress themes without using paid templates, ensuring lightweight and fully customized solutions.",
+      "Collaborated with designers and business development executives (BDEs), and coordinated task assignments for design workflows",
+    ],
+  },
+  {
     title: "Senior Web Developer",
     company: "Versa Forge LLP",
     location: "Tirunelveli",
-    period: "Jan 2025 — Current",
+    period: "Jan 2025 — Nov 2025",
     highlights: [
       "Designed responsive websites using HTML, CSS, JavaScript, WordPress, React.js, and Next.js",
       "Deployed React.js and Next.js apps on Vercel via GitHub and live on VPS servers",
       "Implemented SEO strategies using GA4, GSC, GTM, and structured data",
       "Mentored junior developers through code reviews and best-practice sharing",
-      "Developed custom WordPress plugins integrating AI tools like ChatGPT and Gemini",
+      "Developed custom WordPress plugins with AI-assisted support",
       "Converted HTML designs into custom WordPress themes without paid templates",
     ],
   },
