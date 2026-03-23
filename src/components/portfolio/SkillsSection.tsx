@@ -4,7 +4,8 @@ const skillGroups = [
   { label: "Frontend", skills: ["HTML", "CSS", "JavaScript", "Bootstrap", "React.js", "Next.js", "TypeScript"] },
   { label: "Backend / CMS", skills: ["WordPress", "PHP", "MySQL"] },
   { label: "Design", skills: ["Adobe Photoshop", "Canva"] },
-  { label: "DevOps", skills: ["VPS Server", "GitHub", "Vercel"] },
+  { label: "DevOps", skills: ["VPS Server", "GitHub", "Vercel", "CI/CD Basics", "Netlify", "Domains & DNS Management", "SSL Configuration", "Basic Linux Commands", "cPanel / Plesk",
+"Nginx / Apache configuration", "FTP/SFTP management"] },
   { label: "Digital Marketing", skills: ["SEO", "Google Analytics", "Search Console", "Tag Manager"] },
 ];
 
