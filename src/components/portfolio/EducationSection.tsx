@@ -63,18 +63,7 @@ const EducationSection = () => {
                   Verify <ExternalLink size={12} />
                 </a>
               </div>
-              <div>
-                <p className="text-sm font-medium text-foreground">AI SEO Certification — Zammy Zaif</p>
-                <p className="text-muted-foreground text-xs">February 2022 · ID: ZZ/MSEO/NOV-2021/0050M</p>
-                <a
-                  href="https://it2.tv/seo-update/gseo-certificate-verification/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-primary text-xs flex items-center gap-1 mt-1 hover:underline"
-                >
-                  Verify <ExternalLink size={12} />
-                </a>
-              </div>
+              
             </div>
           </motion.div>
         </div>
